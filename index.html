@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dclann ❤️ Dino</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+text-align:center;
+background:linear-gradient(#ffd6e7,#ffffff);
+overflow-x:hidden;
+}
+
+h1{
+color:#e91e63;
+font-size:45px;
+margin-top:20px;
+}
+
+.swans{
+font-size:60px;
+margin-top:10px;
+}
+
+p{
+max-width:700px;
+margin:auto;
+padding:20px;
+font-size:18px;
+line-height:1.6;
+}
+
+.photos{
+display:flex;
+justify-content:center;
+gap:60px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.photos img{
+width:260px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.propuesta{
+font-size:34px;
+color:#c2185b;
+margin-top:40px;
+}
+
+button{
+margin-top:20px;
+padding:15px 40px;
+font-size:20px;
+background:#ff4d88;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1f6a;
+}
+
+audio{
+margin-top:30px;
+}
+
+/* corazones */
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:20px;
+animation:subir 6s linear infinite;
+}
+
+@keyframes subir{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Dclann ❤️ Dino</h1>
+
+<div class="swans">🦢 🦢</div>
+
+<p>
+A veces las cosas más bonitas comienzan con una simple coincidencia.
+Llegaste a mi vida cuando menos lo esperaba y desde ese momento algo cambió.
+
+Tal vez fue amor a primera vista,
+o tal vez fue el destino que decidió cruzar nuestros caminos.
+
+Hemos pasado por muchas cosas,
+pero hay algo que nunca cambió…
+
+lo especial que eres para mí.
+</p>
+
+<div class="photos">
+<div>
+<h3>Dclann</h3>
+<img src="dclann.png" alt="Foto Dclann">
+</div>
+
+<div>
+<h3>Dino</h3>
+<img src="dino.png" alt="Foto Dino">
+</div>
+</div>
+
+<div class="propuesta">
+Dino… 💍 <br>
+¿Te casarías conmigo y seguir escribiendo esta historia conmigo?
+</div>
+
+<button onclick="respuesta()">Sí ❤️</button>
+
+<br>
+
+<audio id="miMusica" controls loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// Animación de los corazones
+setInterval(function(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+document.body.appendChild(heart);
+setTimeout(()=>{heart.remove()},6000);
+},600);
+
+// Función que se activa al darle "Sí"
+function respuesta(){
+// Esto hace que la música empiece a sonar
+document.getElementById('miMusica').play();
+
+// Muestra el mensaje
+alert("Prometo cuidarte siempre ❤️ - Dclann");
+}
+</script>
+
+</body>
+</html>
